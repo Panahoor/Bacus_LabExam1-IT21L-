@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Identity Cipher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Student Identity Cipher</h2>
+
+    <label>Full Name:</label>
+    <input type="text" id="fullname" placeholder="Enter full name">
+
+    <label>Year Level:</label>
+    <input type="number" id="year" placeholder="1-4">
+
+    <label>Course:</label>
+    <input type="text" id="course" placeholder="BSIT, BSCS">
+
+    <label>Key (1–25):</label>
+    <input type="number" id="key" placeholder="Enter shift key">
+
+    <div class="buttons">
+        <button onclick="encrypt()">Encrypt</button>
+        <button onclick="decrypt()">Decrypt</button>
+        <button onclick="clearFields()">Clear</button>
+
+    </div>
+
+    <h3>Plaintext:</h3>
+    <p id="plaintext"></p>
+
+    <h3>Output:</h3>
+    <p id="output"></p>
+
+    <p id="error" class="error"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
